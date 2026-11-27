@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseStudyCard from '../../components/CaseStudyCard.astro';
+import { getVisibleCaseStudies } from '../../lib/caseStudies';
+
+const entries = await getVisibleCaseStudies();
+---
+
+<BaseLayout title="Work" description="Case studies showing how I approach problems, make tradeoffs, and ship.">
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Work</h1>
+  <p class="mt-4 max-w-2xl text-lg text-muted">
+    Case studies about how I approach problems and make tradeoffs. Details are generalized to
+    respect the confidentiality of the companies I've worked with.
+  </p>
+  {entries.length === 0 ? (
+    <p class="mt-8 text-muted">Case studies are coming soon.</p>
+  ) : (
+    <ul class="mt-10 grid gap-4">
+      {entries.map((entry) => <li><CaseStudyCard entry={entry} /></li>)}
+    </ul>
+  )}
+</BaseLayout>

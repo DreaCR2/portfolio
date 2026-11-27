@@ -1,0 +1,51 @@
+---
+// A 2×2 chart that places options by effort (x) and impact (y), drawn in SVG.
+// Positions are relative (0–1), never real data.
+// Usage: <TradeoffMatrix options={[{ name: 'A', effort: 0.2, impact: 0.8, chosen: true }]} />
+interface Option {
+  name: string;
+  effort: number; // 0 = low, 1 = high
+  impact: number; // 0 = low, 1 = high
+  chosen?: boolean;
+}
+interface Props {
+  options: Option[];
+  title: string;
+}
+const { options, title } = Astro.props;
+
+const size = 320;
+const pad = 44;
+const inner = size - pad * 2;
+const x = (v: number) => pad + v * inner;
+const y = (v: number) => pad + (1 - v) * inner;
+const id = `tm-${Math.random().toString(36).slice(2, 8)}`;
+const level = (v: number) => (v < 0.34 ? 'low' : v < 0.67 ? 'medium' : 'high');
+---
+
+<div class="mx-auto max-w-sm">
+  <svg viewBox={`0 0 ${size} ${size}`} role="img" aria-labelledby={`${id}-t ${id}-d`} class="h-auto w-full">
+    <title id={`${id}-t`}>{title}</title>
+    <desc id={`${id}-d`}>
+      {options.map((o) => `${o.name}: ${level(o.effort)} effort, ${level(o.impact)} impact${o.chosen ? ' (chosen)' : ''}.`).join(' ')}
+    </desc>
+    <rect x={pad} y={pad} width={inner} height={inner} fill="#ffffff" stroke="#d6d3d1" />
+    <line x1={pad + inner / 2} y1={pad} x2={pad + inner / 2} y2={pad + inner} stroke="#d6d3d1" stroke-dasharray="4 4" />
+    <line x1={pad} y1={pad + inner / 2} x2={pad + inner} y2={pad + inner / 2} stroke="#d6d3d1" stroke-dasharray="4 4" />
+    <text x={size / 2} y={size - 12} text-anchor="middle" font-size="13" fill="#57534e">Effort →</text>
+    <text x="16" y={size / 2} text-anchor="middle" font-size="13" fill="#57534e" transform={`rotate(-90 16 ${size / 2})`}>Impact →</text>
+    {options.map((o) => (
+      <g>
+        <circle cx={x(o.effort)} cy={y(o.impact)} r={o.chosen ? 9 : 7} fill={o.chosen ? '#0f5f5c' : '#ffffff'} stroke="#0f5f5c" stroke-width="2.5" />
+        <text
+          x={x(o.effort)}
+          y={y(o.impact) - 14}
+          text-anchor="middle"
+          font-size="12"
+          font-weight={o.chosen ? '700' : '500'}
+          fill="#1c1917"
+        >{o.name}</text>
+      </g>
+    ))}
+  </svg>
+</div>

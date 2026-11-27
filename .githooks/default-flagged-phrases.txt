@@ -1,0 +1,11 @@
+# Generic phrases that should never appear on the public site.
+# Checked only in published content (src/ and public/).
+# One phrase per line. Lines starting with # are ignored.
+internal only
+confidential
+do not distribute
+not for distribution
+proprietary
+under NDA
+company confidential
+internal use

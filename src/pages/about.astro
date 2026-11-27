@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../site.config';
+// Replace the placeholder paragraphs below with your own words.
+// Follow the voice rules in CLAUDE.md: plain, direct, no buzzwords, no hype.
+---
+
+<BaseLayout title="About" description={`About ${site.name}.`}>
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">About</h1>
+  <div class="prose prose-stone prose-lg mt-8 max-w-none prose-a:text-accent">
+    <p>
+      I'm a {site.title.toLowerCase()} based in {site.location}. I work on products where the user
+      experience, what engineering can build, and what the business needs all have to fit together.
+    </p>
+    <p>
+      I like starting with the problem, not the solution. Most of my work is figuring out what
+      actually needs to change, testing small versions early, and making tradeoffs out in the open
+      so the team can see why we chose what we chose.
+    </p>
+    <h2>How I work</h2>
+    <ul>
+      <li>I write things down. Short docs save long meetings.</li>
+      <li>I bring engineers in early, before designs are fixed.</li>
+      <li>I use AI tools to explore and draft faster, and I check everything they produce.</li>
+    </ul>
+    <h2>Get in touch</h2>
+    <p>
+      Email me at <a href={`mailto:${site.email}`}>{site.email}</a>
+      {site.links.map((l, i) => (
+        <>{i === site.links.length - 1 ? ', or find me on ' : ', '}<a href={l.href}>{l.label}</a></>
+      ))}.
+    </p>
+  </div>
+</BaseLayout>

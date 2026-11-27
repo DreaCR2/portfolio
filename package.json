@@ -1,0 +1,26 @@
+{
+  "name": "portfolio",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio with a safe system for writing case studies about confidential work.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/check-case-studies.mjs && astro build",
+    "preview": "astro preview",
+    "check:case-studies": "node scripts/check-case-studies.mjs",
+    "a11y": "npm run build && node scripts/a11y.mjs",
+    "check:safety": "sh .githooks/pre-push --check-all",
+    "prepare": "node scripts/install-hooks.mjs"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "pa11y": "^10.0.0"
+  }
+}

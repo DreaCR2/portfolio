@@ -1,0 +1,90 @@
+---
+title: Simplifying first-time setup for a team tool
+summary: New teams were giving up during setup. I redesigned the flow so teams could get to their first useful result in one sitting.
+role: Lead product designer
+industry: B2B software
+timeframe: 2024 · about 4 months
+tags: [Onboarding, Research, Prototyping]
+order: 1
+sample: true
+publicTestConfirmed: true
+---
+
+import Figure from '../../components/Figure.astro';
+import FlowDiagram from '../../components/visuals/FlowDiagram.astro';
+import TradeoffMatrix from '../../components/visuals/TradeoffMatrix.astro';
+
+## What problem existed?
+
+New customers signed up, started setup, and many never finished. Setup asked for a lot of information up front: team details, permissions, integrations, and preferences. Most of it didn't matter until later. People hit a wall of decisions before they saw anything useful, and a large share left before inviting a single teammate.
+
+## Why did it matter?
+
+A team that never finishes setup never sees the product's value, so it never renews. Sales and support were also spending time walking new customers through steps that should have been self-explanatory. Fixing setup would help new customers, take load off support, and give the sales team a better first impression to point to.
+
+## What constraints existed?
+
+- A fixed engineering team of three for one quarter.
+- The permissions system could not be rebuilt. Any change had to work with it as it was.
+- Some customers required certain security settings before any data was added.
+- Setup had to work on a laptop and a phone, since many admins started on mobile.
+- No changes to pricing or plan structure were in scope.
+
+## What role did I play?
+
+I was the lead designer. I ran the research, mapped the existing flow, led the design of the new one, and worked with the engineering lead on what we could ship in the quarter. I partnered with a product manager on priorities and with a support lead who knew where customers got stuck.
+
+## What options were explored?
+
+- **Polish the existing flow.** Keep every step, but improve the copy, layout, and progress indicator.
+- **Guided checklist.** Drop people into the product right away with a checklist of setup tasks they could do in any order.
+- **Shortest path first.** Ask only what's needed to reach a first useful result, then prompt for the rest in context, when it becomes relevant.
+- **Templates.** Offer pre-filled setups by team type so people could start from something close to right.
+
+<Figure caption="The four options placed by relative effort and expected impact. We chose 'Shortest path' and kept templates as a later step.">
+  <TradeoffMatrix
+    title="Options compared by effort and impact"
+    options={[
+      { name: 'Polish', effort: 0.2, impact: 0.25 },
+      { name: 'Checklist', effort: 0.45, impact: 0.55 },
+      { name: 'Shortest path', effort: 0.5, impact: 0.82, chosen: true },
+      { name: 'Templates', effort: 0.82, impact: 0.7 },
+    ]}
+  />
+</Figure>
+
+## What tradeoffs were considered?
+
+Polishing was cheap but didn't touch the real problem: too many decisions too early. Templates tested well but needed content and maintenance we couldn't staff that quarter. The checklist gave people freedom, but in testing many skipped the security steps that some customers required.
+
+Shortest path first gave the biggest improvement for the effort. The cost was that some settings would be configured later, by fewer people. We accepted that, and made sure required security settings still came first for the customers who needed them.
+
+## How did UX, engineering feasibility, and business strategy intersect?
+
+The best experience on paper was a fully adaptive flow that changed based on team type. Engineering showed me it would mean reworking the permissions system, which was off the table. So we split setup into two parts: a short required core, and later prompts that appear when a person first uses a related feature. That fit the existing system, shipped in one quarter, and supported the business goal of getting more teams to invite teammates early.
+
+<Figure caption="The new setup path, with the first useful result highlighted. Other settings are asked for later, when they become relevant.">
+  <FlowDiagram
+    label="New setup flow"
+    steps={['Create account', 'Name your team', 'Required security', 'First result', 'Invite teammates']}
+    highlight={3}
+  />
+</Figure>
+
+## How was AI used in the process?
+
+I used an AI assistant to cluster open-ended survey answers into themes, then read the raw answers myself to check the groupings. It missed a theme about mobile use that turned out to matter, which is why I always check. I also used it to draft variations of setup copy, which helped me get to a few strong options faster. All final copy was edited by me and reviewed by the team.
+
+## What was learned?
+
+Asking for less up front is easier to agree with than to do. Every team had a reason its setting belonged in the first step. Showing the drop-off at each step, side by side, ended most of those debates.
+
+I also learned to bring engineers into option reviews before I had a favorite. The two-part setup idea came from a conversation with the engineering lead, not from me.
+
+## What was the outcome?
+
+- Far more new teams finished setup in their first session.
+- More teams invited a teammate in their first week.
+- Support reported fewer setup-related questions.
+- The two-part pattern was later reused in two other product areas.
+- Templates moved to the next quarter's plan, based on what we learned.

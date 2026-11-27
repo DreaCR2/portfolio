@@ -1,0 +1,52 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getVisibleCaseStudies } from '../../lib/caseStudies';
+import { url } from '../../site.config';
+
+export async function getStaticPaths() {
+  const entries = await getVisibleCaseStudies();
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, summary, role, industry, timeframe, tags, sample, publicTestConfirmed } = entry.data;
+---
+
+<BaseLayout title={title} description={summary}>
+  <article>
+    <a href={url('/work/')} class="text-sm text-accent underline underline-offset-4 no-print">← All work</a>
+
+    {!publicTestConfirmed && (
+      <p role="note" class="mt-6 rounded-md border-2 border-red-700 bg-red-50 p-4 text-red-900">
+        <strong>Local preview only.</strong> This case study is hidden from the published site until you set
+        <code>publicTestConfirmed: true</code> after running the Public Test.
+      </p>
+    )}
+    {sample && (
+      <p role="note" class="mt-6 rounded-md border border-amber-300 bg-amber-50 p-4 text-amber-900">
+        <strong>Sample case study.</strong> This is a fictional example that shows the format. It does not describe real work.
+      </p>
+    )}
+
+    <header class="mt-6">
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{title}</h1>
+      <p class="mt-4 text-lg text-muted">{summary}</p>
+      <dl class="mt-6 grid grid-cols-1 gap-4 border-y border-line py-4 text-sm sm:grid-cols-3">
+        <div><dt class="font-semibold">Role</dt><dd class="text-muted">{role}</dd></div>
+        <div><dt class="font-semibold">Context</dt><dd class="text-muted">{industry}</dd></div>
+        <div><dt class="font-semibold">Timeframe</dt><dd class="text-muted">{timeframe}</dd></div>
+      </dl>
+      {tags.length > 0 && (
+        <ul class="mt-4 flex flex-wrap gap-2" aria-label="Topics">
+          {tags.map((t) => <li class="rounded-full bg-accent-soft px-3 py-1 text-sm text-accent">{t}</li>)}
+        </ul>
+      )}
+    </header>
+
+    <div class="prose prose-stone mt-10 max-w-none prose-headings:scroll-mt-6 prose-h2:mt-12 prose-h2:text-2xl prose-a:text-accent">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

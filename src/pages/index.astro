@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CaseStudyCard from '../components/CaseStudyCard.astro';
+import { getVisibleCaseStudies } from '../lib/caseStudies';
+import { site, url } from '../site.config';
+
+const featured = (await getVisibleCaseStudies()).slice(0, 3);
+---
+
+<BaseLayout title={site.name}>
+  <section aria-labelledby="intro">
+    <p class="text-base font-medium text-accent">{site.title}</p>
+    <h1 id="intro" class="mt-2 text-3xl font-bold tracking-tight sm:text-5xl">
+      Hi, I'm {site.name}.
+    </h1>
+    <p class="mt-5 max-w-2xl text-lg text-muted sm:text-xl">{site.tagline}</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href={url('/work/')} class="inline-flex min-h-11 items-center rounded-md bg-accent px-5 font-semibold text-white no-underline hover:bg-ink">
+        See my work
+      </a>
+      <a href={url('/about/')} class="inline-flex min-h-11 items-center rounded-md border border-line px-5 font-semibold text-ink no-underline hover:border-accent hover:text-accent">
+        About me
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="selected" class="mt-16">
+    <h2 id="selected" class="text-2xl font-semibold">Selected work</h2>
+    {featured.length === 0 ? (
+      <p class="mt-4 text-muted">Case studies are coming soon.</p>
+    ) : (
+      <ul class="mt-6 grid gap-4">
+        {featured.map((entry) => <li><CaseStudyCard entry={entry} headingLevel="h3" /></li>)}
+      </ul>
+    )}
+  </section>
+</BaseLayout>

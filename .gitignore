@@ -1,0 +1,18 @@
+# Private notes about real work. NEVER upload. (The pre-push hook also blocks it.)
+capture/
+
+# Build output and dependencies
+dist/
+.astro/
+node_modules/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/

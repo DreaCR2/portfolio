@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../site.config';
+
+// Edit your experience here. Describe employers and outcomes in general,
+// portfolio-safe terms (see portfolio-safety-charter.md).
+const experience = [
+  {
+    role: 'Senior Product Designer',
+    org: 'Company name',
+    dates: '2022 – Present',
+    points: [
+      'Led design for a core workflow used by most of the customer base.',
+      'Worked with engineering and product leads to cut scope without cutting the user goal.',
+      'Set up a lightweight research practice the team still uses.',
+    ],
+  },
+  {
+    role: 'Product Designer',
+    org: 'Company name',
+    dates: '2019 – 2022',
+    points: [
+      'Designed and shipped features across web and mobile.',
+      'Built and maintained shared UI components with front-end engineers.',
+    ],
+  },
+];
+
+const skills = ['Product design', 'User research', 'Prototyping', 'Design systems', 'Accessibility', 'AI-assisted workflows'];
+const education = [{ degree: 'Degree, Field of study', school: 'School name', year: 'Year' }];
+---
+
+<BaseLayout title="Resume" description={`Resume of ${site.name}.`}>
+  <div class="flex flex-wrap items-baseline justify-between gap-4">
+    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Resume</h1>
+    <p class="text-sm text-muted no-print">Tip: use your browser's Print option to save this page as a PDF.</p>
+  </div>
+  <p class="mt-4 text-lg text-muted">{site.name} · {site.title} · {site.location}</p>
+
+  <section aria-labelledby="exp" class="mt-10">
+    <h2 id="exp" class="text-2xl font-semibold">Experience</h2>
+    <ol class="mt-6 space-y-8">
+      {experience.map((job) => (
+        <li>
+          <h3 class="text-lg font-semibold">{job.role}, {job.org}</h3>
+          <p class="text-sm text-muted">{job.dates}</p>
+          <ul class="mt-3 list-disc space-y-1 pl-5">
+            {job.points.map((p) => <li>{p}</li>)}
+          </ul>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section aria-labelledby="skills" class="mt-12">
+    <h2 id="skills" class="text-2xl font-semibold">Skills</h2>
+    <ul class="mt-4 flex flex-wrap gap-2">
+      {skills.map((s) => <li class="rounded-full border border-line px-3 py-1 text-sm">{s}</li>)}
+    </ul>
+  </section>
+
+  <section aria-labelledby="edu" class="mt-12">
+    <h2 id="edu" class="text-2xl font-semibold">Education</h2>
+    <ul class="mt-4 space-y-2">
+      {education.map((e) => <li><span class="font-semibold">{e.degree}</span>, {e.school}, {e.year}</li>)}
+    </ul>
+  </section>
+</BaseLayout>

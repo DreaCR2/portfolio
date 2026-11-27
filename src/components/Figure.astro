@@ -1,0 +1,16 @@
+---
+// Wraps every case-study visual. The note makes clear it is an illustration,
+// not a screenshot of a real product.
+interface Props {
+  caption: string;
+}
+const { caption } = Astro.props;
+---
+
+<figure class="not-prose my-10 rounded-lg border border-line bg-stone-50 p-4 sm:p-6">
+  <slot />
+  <figcaption class="mt-4 text-sm text-muted">
+    {caption}
+    <span class="block mt-1 italic">Illustrative diagram, not a screenshot of the actual product.</span>
+  </figcaption>
+</figure>

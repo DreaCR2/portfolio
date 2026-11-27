@@ -1,0 +1,109 @@
+#!/bin/sh
+# Portfolio safety check. Runs automatically before every `git push`.
+# Blocks the push if it would upload:
+#   1. any file from the private capture/ folder
+#   2. any banned word from capture/banned-words.txt (your private list)
+#   3. any generic confidentiality phrase (.githooks/default-flagged-phrases.txt) in site content
+# Run it on everything at any time with: npm run check:safety
+
+ROOT=$(git rev-parse --show-toplevel) || exit 1
+cd "$ROOT" || exit 1
+
+PRIVATE_LIST="capture/banned-words.txt"
+DEFAULT_LIST=".githooks/default-flagged-phrases.txt"
+ZERO=0000000000000000000000000000000000000000
+TMP=$(mktemp -d 2>/dev/null || mktemp -d -t portfolio)
+trap 'rm -rf "$TMP"' EXIT
+FAIL=0
+
+public_test() {
+  cat <<'MSG'
+
+  ┌─ THE PUBLIC TEST ─────────────────────────────────────────────────┐
+  │ If my manager, a lawyer, a future employer, and the original      │
+  │ company all read this, would they agree it shows my contribution  │
+  │ without exposing anything private?                                │
+  │                                                                   │
+  │ If the answer is not a clear "yes", stop and revise.              │
+  │ See portfolio-safety-charter.md                                   │
+  └───────────────────────────────────────────────────────────────────┘
+
+MSG
+}
+
+# Turn a word list into a clean grep pattern file (drop comments and blank lines).
+clean_list() {
+  [ -f "$1" ] && sed -e 's/#.*$//' -e 's/[[:space:]]*$//' -e 's/^[[:space:]]*//' "$1" | grep -v '^$' > "$2"
+  [ -s "$2" ]
+}
+
+HAVE_PRIVATE=0; HAVE_DEFAULT=0
+clean_list "$PRIVATE_LIST" "$TMP/private" && HAVE_PRIVATE=1
+clean_list "$DEFAULT_LIST" "$TMP/default" && HAVE_DEFAULT=1
+
+report() {
+  echo ""
+  echo "  ✗ BLOCKED: $1"
+  sed 's/^/      /' "$2" | head -40
+  FAIL=1
+}
+
+# ---------- Mode 1: npm run check:safety (scan every tracked file) ----------
+if [ "$1" = "--check-all" ]; then
+  echo "Checking every tracked file..."
+  git ls-files | grep '^capture/' > "$TMP/cap" && report "files from capture/ are tracked by Git (run: git rm --cached -r capture)" "$TMP/cap"
+  if [ $HAVE_PRIVATE = 1 ]; then
+    git ls-files -z | xargs -0 grep -n -i -w -F -f "$TMP/private" -- 2>/dev/null > "$TMP/hits" && report "banned words found" "$TMP/hits"
+    git ls-files | grep -i -w -F -f "$TMP/private" > "$TMP/names" && report "banned words in file names" "$TMP/names"
+  fi
+  if [ $HAVE_DEFAULT = 1 ]; then
+    git ls-files -z -- src public | xargs -0 grep -n -i -w -F -f "$TMP/default" -- 2>/dev/null > "$TMP/hits2" && report "confidentiality phrases in site content" "$TMP/hits2"
+  fi
+  [ $HAVE_PRIVATE = 0 ] && echo "  Note: no private banned-words list yet. Add one at $PRIVATE_LIST"
+  if [ $FAIL = 1 ]; then public_test; exit 1; fi
+  echo "  ✓ No problems found."
+  public_test
+  exit 0
+fi
+
+# ---------- Mode 2: pre-push (scan only the commits being uploaded) ----------
+# Git sends one line per branch being pushed: <local ref> <local sha> <remote ref> <remote sha>
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$ZERO" ] && continue   # deleting a branch, nothing to check
+
+  # Every commit being pushed that isn't already on the remote (including older ones,
+  # so a word added and later removed still gets caught).
+  git log --format= --name-only "$local_sha" --not --remotes | sort -u | grep -v '^$' >> "$TMP/files"
+  git log --format= -p -U0 --no-color "$local_sha" --not --remotes >> "$TMP/patch"
+  git log --format= -p -U0 --no-color "$local_sha" --not --remotes -- src public >> "$TMP/site_patch"
+done
+
+touch "$TMP/files" "$TMP/patch" "$TMP/site_patch"
+grep '^+' "$TMP/patch" | grep -v '^+++ ' > "$TMP/added"
+grep '^+' "$TMP/site_patch" | grep -v '^+++ ' > "$TMP/site_added"
+
+grep '^capture/' "$TMP/files" > "$TMP/cap" && report "this push includes files from the private capture/ folder" "$TMP/cap"
+
+if [ $HAVE_PRIVATE = 1 ]; then
+  grep -i -w -F -f "$TMP/private" "$TMP/added" > "$TMP/hits" && report "banned words found in the changes (shown below)" "$TMP/hits"
+  grep -i -w -F -f "$TMP/private" "$TMP/files" > "$TMP/names" && report "banned words found in file names" "$TMP/names"
+else
+  echo "  Note: no private banned-words list yet. Add your work email domain and project names to $PRIVATE_LIST"
+fi
+
+if [ $HAVE_DEFAULT = 1 ]; then
+  grep -i -w -F -f "$TMP/default" "$TMP/site_added" > "$TMP/hits2" && report "confidentiality phrases found in site content" "$TMP/hits2"
+fi
+
+if [ $FAIL = 1 ]; then
+  echo ""
+  echo "  Push stopped. Remove the items above from your commits, then push again."
+  echo "  (If a banned word was committed earlier and later deleted, it's still in history:"
+  echo "   ask for help rewriting the commit before pushing.)"
+  public_test
+  exit 1
+fi
+
+echo "  ✓ Portfolio safety check passed."
+public_test
+exit 0

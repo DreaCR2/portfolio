@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../site.config';
+---
+
+<BaseLayout title="Page not found">
+  <h1 class="text-3xl font-bold tracking-tight">Page not found</h1>
+  <p class="mt-4 text-lg text-muted">That page doesn't exist. Try the <a class="text-accent underline underline-offset-4" href={url('/')}>home page</a>.</p>
+</BaseLayout>
