@@ -270,3 +270,24 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
   signage and poster work.
 - 91DCF974 "Free Yourself"
 - C013C977 "NewES_20250910_CChessle… Facebook Cover 1200x628"
+
+## Newsletter issues received (ES repo case-study/, Dec 6)
+| File | Issue | Notes |
+|---|---|---|
+| Event Space EBlast - JULY MID MONTH V2 - APPROVED.png | July 16–31, 2026 | First issue sent. Lead feature: Lexar Soccer Fan Zone. |
+| V3 -1300x - Full.png | July 1–16 | Header reads 07/01–07/16. Probably the redesign proposal mockup, not a sent issue. **[ask Drea]** |
+| 4422A777… .png / ES August 2of2 Desktop 1300x.pdf | August, 2 of 2 | |
+| SEPTEMBER V3 - Final V3 1.pdf | September, 1 of 2 | |
+| ES SEP2 FULL V3.png | September, 2 of 2 | |
+| Oct 2 of 2.png | October, 2 of 2 | 1300x15000, the longest |
+| 1B7BD371… .pdf (ES November - Final Final) | November, 1 of 2 | Last sliced issue |
+| (photos only) ES November 02 of 02.aic, ES December 01 of 02.aic | Nov 2 and Dec 1 | Coded, with live text |
+
+### The coded build, from Drea's photos of Illustrator
+- One artboard per event (November 02: 22 artboards; December 01: about 30). Each card
+  exports at exactly the same size.
+- Layers: Guides + Bars; Logo, Month, Date; 01–08 "2-Up" rows; Nikon Day; Feature 02;
+  ES YouTube Banner; End Feature Event; Squiggles; Assets.
+- A kit beside the artboards: location-marker lockups, the five swatches, Register Now
+  button styles, the brush-stroke feature backing and B&H badges.
+- Description copy is set to a 5-line limit.
