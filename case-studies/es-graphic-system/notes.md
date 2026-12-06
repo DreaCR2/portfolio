@@ -291,3 +291,10 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
 - A kit beside the artboards: location-marker lockups, the five swatches, Register Now
   button styles, the brush-stroke feature backing and B&H badges.
 - Description copy is set to a 5-line limit.
+
+## Production pipeline, confirmed Dec 6
+1. Layouts are built in Illustrator.
+2. Every exported image is opened in Photoshop for extra QC, then scaled to its final
+   dimensions at 300 dpi.
+3. The 2 print formats (Poster and Letter) are converted to PDF in Photoshop. That's why
+   the print PDF metadata names Photoshop.
