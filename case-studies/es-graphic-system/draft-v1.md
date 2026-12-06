@@ -68,7 +68,7 @@ moving the work to Illustrator.
 
 With the right tool, an event took about a day and produced nine graphics. A Square with
 QR turned out to be unnecessary, so it was dropped, leaving eight. When the space added a
-320×1080 screen, the Store Wayfinder brought the set back to nine. By the end of August 2025 the system
+320×1080 screen at the end of 2025, the Store Wayfinder brought the set back to nine. By the end of August 2025 the system
 was taking shape with every package I built. An event took a few hours, and I could finish
 two or three in a day.
 
