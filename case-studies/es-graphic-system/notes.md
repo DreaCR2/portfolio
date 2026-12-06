@@ -124,7 +124,34 @@ Author: Andrea Ortado, Associate Art Director, Consumer & Social Marketing.
 - The ES repo is private, but dreacr2.studio is a public GitHub Pages site. The 1.0 PDF
   in assets/ is publicly downloadable (checked: HTTP 200). Flagged to Drea.
 
-## Images referenced in B27.1.md (not received yet)
+## Images received (ES repo, case-study/)
+- **Before.** Nanuk Demo Zone, Tuesday Oct 24 (2023; the offers run through 10/31/23).
+  - D541CC1D… .pdf: the 22x28 advertising poster, the only asset social received.
+  - 6835B16E… .jpg: Drea's 1920x1080 social adaptation.
+  - 70B11464… .jpg: Drea's 1080x1920 social adaptation (4500x8000).
+  - What the poster looks like: B&H Photo-Video-Audio logo, Futura-style caps, red offer
+    cards, a DATE / TIME / LOCATION / ABOUT THE EXPERIENCE block, and "Come, learn, and
+    enjoy".
+- **First new-ES graphic.** IMG_1606.jpeg: From Fear to Flash, A Midtown Photowalk, with
+  JC Carey (Westcott). Wednesday June 25 (2025). Made in Photoshop.
+  - Montserrat in white and blue. The "New" script is already in the location line, with
+    "Learn More" in script by the QR code.
+  - This is a screenshot. The original PDF wasn't uploaded, but the screenshot is enough.
+- **Newsletter, August 2026 (issue 2 of 2).** 4422A777… .png, 1300x10029.
+  - Header: a B&W group photo with "August" in script at the B&H Event Space.
+  - Featured module (wide, with a brush-stroke backing): Content Creation for Musicians.
+  - 2-up event cards: the Square artboard art, a yellow brush date bar, description and a
+    REGISTER NOW pill.
+  - "Never miss a moment!" YouTube band.
+  - Footer: New B&H Event Space marker, "Free in-store workshops & online education",
+    Full Schedule / Visit / Contact icons, social icons.
+  - About 12 events, Aug 17 to Sep 2.
+- **Newsletter, November 2026 (coded version).** 1B7BD371… .pdf, 1083x14400.
+  - Same modules. About 25 events, Nov 2–30, including Nikon Day (Nov 19, 2026) as a
+    featured module and a multi-date EufyMake demo.
+  - "Please note: this photowalk does not begin at the B&H Superstore" tag on off-site
+    photowalks.
+- So the newsletter started in July 2026: about 10 issues by early December.
 - Nanuk images (2 JPGs) and Nanuk 22x28 v2.pdf
 - Fear to Flash Photowalk.pdf
 - ES August 2of2 Desktop 1300x.png (newsletter)
@@ -132,6 +159,6 @@ Author: Andrea Ortado, Associate Art Director, Consumer & Social Marketing.
 
 ## Still open
 - [ ] Time for one 9-format campaign: before the system, with 1.0, and with the builder now?
-- [ ] Newsletter: first issue July 2025 or July 2026? Issues so far?
+- [ ] Confirm the newsletter started July 2026, about 10 issues so far
 - [ ] Number of producers (about 7?)
 - [ ] When did digital signage schedules and the weekly banner start?
