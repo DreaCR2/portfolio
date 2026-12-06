@@ -249,7 +249,23 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
   Schedules expanded to signage later. No exact date.
 - **Producers:** not answered. Use "all Event Space producers".
 
-### Images referenced in round 2 (not uploaded yet)
+### Round 2 images received (ES repo, case-study/)
+- **Opening Week Reception with Ira Block, Monday July 21 (2025).**
+  - 55E59353 (poster), 3945A9D2 (1080x1920), F3223A19 (1920x1080), BD7DC2AE (2000x2000).
+  - The early set: 4 graphics. Montserrat with Better Times "Reception", the "with"
+    headshot, Bild Yellow date punctuation, "New" script, QR code with "Learn More".
+- **How to Find Yourself as a Photographer, with Derek Fahsbender, Monday Aug 11 (2025).**
+  - 91DCF974: a Finder screenshot of the output files.
+  - 9 files: FB Cover, H no QR, H QR, Letter PDF, Poster PDF, Sq no QR, Sq QR,
+    V no QR, V QR. This is the first set of nine, including the Square with QR.
+- **Strobe Lighting for Beginners, with Charles Chessler, Wednesday Sep 10 (2025).**
+  - C013C977: a Finder screenshot of the output files.
+  - 8 files, Square with QR already dropped. Already uses NewES_20250910_ folder naming.
+  - The poster PDF's metadata says it was created Aug 20, 2025 by Adobe Photoshop 26.9.
+- These three show the format count going 4, then 9, then 8 between July and September
+  2025.
+
+### Earlier list (now received)
 - 55E59353 "PENING", 3945A9D2 "BH", F3223A19 "OPEN", BD7DC2AE "Event Space": early
   signage and poster work.
 - 91DCF974 "Free Yourself"

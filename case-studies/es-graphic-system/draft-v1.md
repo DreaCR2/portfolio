@@ -66,6 +66,10 @@ stakeholders then redefined what we needed: how many graphics, which kinds, and 
 would be used and distributed. The answer was a full campaign per event, and that meant
 moving the work to Illustrator.
 
+*[Visual: the progression in three events: Opening Week Reception (July 21, 2025,
+4 graphics), How to Find Yourself as a Photographer (Aug 11, 9 files) and Strobe Lighting
+for Beginners (Sep 10, 8 files, already using NewES_ folder naming)]*
+
 With the right tool, an event took about a day and produced nine graphics. A Square with
 QR turned out to be unnecessary, so it was dropped, leaving eight. By the end of August
 2025 the system was taking shape with every package I built. An event took a few hours,
