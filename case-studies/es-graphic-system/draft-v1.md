@@ -22,7 +22,7 @@ Andrea Ortado · Associate Art Director, Consumer & Social Marketing · B&H Phot
 - **340 events** designed since May 2025
 - **1 designer:** me
 - **From 1–2 days per event to 4–5 events a day,** with twice as many graphics per event
-- **8 formats per event,** from 27×33 in print posters to in-store signage and social
+- **9 formats per event,** from 27×33 in print posters to in-store signage and social
 - **4 channels built on the system:** event campaigns, weekly social schedules, digital
   signage and the bi-monthly newsletter
 - **2.0 built in about 7 weeks:** a web-based brand guide and designer's toolkit
@@ -66,8 +66,9 @@ stakeholders then redefined what we needed: how many graphics, which kinds, and 
 would be used and distributed. The answer was a full campaign per event, and that meant
 moving the work to Illustrator.
 
-With the right tool, an event took about a day and produced nine graphics. We later
-dropped one format that wasn't needed, leaving eight. By the end of August 2025 the system
+With the right tool, an event took about a day and produced nine graphics. A Square with
+QR turned out to be unnecessary, so it was dropped, leaving eight. When the space added a
+320×1080 screen, the Store Wayfinder brought the set back to nine. By the end of August 2025 the system
 was taking shape with every package I built. An event took a few hours, and I could finish
 two or three in a day.
 
@@ -91,9 +92,8 @@ are defaults. When a rule and the work conflict, the hero image comes first.
 
 **What it defines:**
 - **Nine formats per campaign:** Poster 27×33 in, Letter, Horizontal and Vertical (each
-  with and without QR), Square, Facebook Event Cover and a 320×1080 Store Wayfinder.
-  *[CONFIRM: the guide lists nine; you said eight are produced now. Which format was
-  dropped?]*
+  with and without QR), Square, Facebook Event Cover, and a 320×1080 Store Wayfinder for
+  the space's new screen.
 - **Typography:** Montserrat for everything structural. Better Times script only as an
   accent inside the title element, and every title element is bespoke.
 - **Five core colors:** Bild Yellow, True White, Not White, True Black and Not Black. The
@@ -206,7 +206,7 @@ correction into one source that both the guide and the builder read from.
 | | Before the system | 1.0 (Aug 2025) | 2.0 (now) |
 |---|---|---|---|
 | Time per event | 1–2 days | A few hours | 4–5 events a day |
-| Graphics per event | 3 signage + 1 poster | 9, later 8 | 8, plus schedules, signage and newsletter |
+| Graphics per event | 3 signage + 1 poster | 9, then 8 | 9, plus schedules, signage and newsletter |
 | Tool | Photoshop, by eye | Illustrator templates | Web toolkit + Illustrator |
 
 **Event volume, one designer:**
@@ -226,4 +226,8 @@ fix a weak hero image, but it makes sure everything around the image is right ev
 
 ## What's next: 3.0
 
-*[Placeholder: to be written when 3.0 is running]*
+The newsletter graphic is still adapted by hand from each event's Square artboard. In 3.0
+it becomes the **tenth format**, built in the same pass as the other nine, so every event
+is newsletter-ready the moment its package is done.
+
+*[To be expanded when 3.0 is running]*
