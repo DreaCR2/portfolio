@@ -206,8 +206,7 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
 | Mobile Readability | 5 | 9 |
 
 ### Questions about the docx
-- [ ] Who scored it: Drea, a team rubric, or a review? Is the 56–63 target an official
-      standard?
+- [x] Scorecard: built from structured critiques Drea ran in Claude chats (no manager or peer designers to review). Not an official or team score. Draft uses the seven criteria without the numbers.
 - [ ] Is there a screenshot of the old automated newsletter for a before/after?
 
 ## Round 2 answers (CaseStudy_Questions_Round_2.md, Dec 6)

@@ -148,9 +148,9 @@ Before the redesign it was an automated feed rather than a designed email:
 *[Visual: the old automated newsletter beside the August and November 2026 issues
 [CONFIRM: do you have a screenshot of the old one?]]*
 
-**Design scorecard: 27/70 before, 64/70 after.** That's seven categories, against a
-production target of 56–63. *[CONFIRM: who scored it, and is the target a team
-standard?]*
+**Reviewed against seven criteria:** visual hierarchy and layout, creative direction
+fit, asset quality, typography, brand consistency, CTA clarity, and mobile readability.
+The redesign addresses every gap the review found in the original.
 
 **How it evolved.** The redesign launched in mid-July 2026, and 8 issues have gone out
 since. At first I adapted each event's Square artboard into an Illustrator template, then
