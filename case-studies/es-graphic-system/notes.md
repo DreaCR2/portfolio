@@ -302,3 +302,12 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
 - Correction: the newsletter launched at the start of July 2026 (July 1–16 issue), not
   mid-July. Known issues sent: Jul 1, Jul 2, Aug 2, Sep 1, Sep 2, Oct 2, Nov 1, Nov 2,
   Dec 1. That's 9, against the earlier estimate of 8. **[confirm the count]**
+
+- **Count confirmed, Dec 6: 10 issues in the redesigned system.**
+  - Jul 1, Jul 2, Aug 1, Aug 2, Sep 1, Sep 2, Oct 2, Nov 1, Nov 2, Dec 1.
+  - Oct 1 went out in the old automated format while Drea was on vacation.
+  - Aug 1 file: "B&H Event Space E-Blast - August Full - V3 FINAL.png".
+  - Dec 1 file: an inbox PDF from Outlook, 12 pages, sent Tue Dec 1, 2026, 10:04 AM ET.
+    Subject: "'Tis the Season of Giving, Receiving, and LEARNING - December at the B&H
+    Event Space". The descriptions are live text, which confirms the coded build.
+- Oct 1, sent in the old format, could be the "before" example. **[ask Drea for it]**

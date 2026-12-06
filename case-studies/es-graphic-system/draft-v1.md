@@ -156,8 +156,9 @@ Before the redesign it was an automated feed rather than a designed email:
 fit, asset quality, typography, brand consistency, CTA clarity, and mobile readability.
 The redesign addresses every gap the review found in the original.
 
-**How it evolved.** The redesign launched at the start of July 2026, and [CONFIRM: count] issues have gone out
-since. At first I adapted each event's Square artboard into an Illustrator template, then
+**How it evolved.** The redesign launched at the start of July 2026, and 10 issues have gone out
+since. (The one gap was early October: while I was on vacation, that send went out in
+the old automated format.) At first I adapted each event's Square artboard into an Illustrator template, then
 exported, sliced and handed the images off through JIRA. Since mid-November, the email is
 coded. I still design every event graphic. Each event now has its own artboard, so every
 card exports at exactly the same size, and I rewrite every event description to fit.
