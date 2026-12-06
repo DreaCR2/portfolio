@@ -209,3 +209,49 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
 - [ ] Who scored it: Drea, a team rubric, or a review? Is the 56–63 target an official
       standard?
 - [ ] Is there a screenshot of the old automated newsletter for a before/after?
+
+## Round 2 answers (CaseStudy_Questions_Round_2.md, Dec 6)
+
+### Production time per event
+1. **Old workflow, 2025, before the system.**
+   - Each event got 3 digital signage graphics with a QR code, plus a printed poster for
+     store display.
+   - 1–2 days per event in Photoshop. Drea sourced and created all assets herself.
+2. **Stakeholder meetings.**
+   - These redefined how many graphics, what kinds, how they'd be used and how they'd be
+     distributed.
+   - That led to the move to Illustrator.
+3. **In Illustrator, using the right tool.**
+   - An event took about a day and produced 9 graphics.
+   - Later it was 8: there was no real need for a Square with QR.
+4. **End of August 2025.** The system was taking shape with each package. A few hours per
+   event, 2–3 events a day.
+5. **Fall 2025 to 2026, system documented and final.**
+   - Event volume plus the extra work from each event made the workload unsustainable,
+     with no extra help.
+   - Drea took an AI approach and built 2.0: a web-based brand guide and designer's
+     toolkit with the QR builder, Location Marker, all rules, workflows and scripts.
+   - Fixed assets and rules (about 40%) are automated. Files arrive prepped in
+     Illustrator, ready for the designer to create the title element, hierarchy, layout
+     and composition across all aspect ratios (about 60% designer skill).
+   - **Now 4–5 events a day.**
+   - Same caveat throughout: it depends on assets being provided, strong imagery, and no
+     extra design adjustments.
+   - Built to process 200+ events a year, with different hero images and copy each time.
+     "40% automation, 60% designer skill" is the best way to produce high-volume,
+     well-designed marketing for the department.
+
+### Other answers
+- **Newsletter:** the redesign first went out mid-July 2026. 8 issues so far, after
+  holiday breaks. Drea will send all of them later.
+- **Weekly social schedules:** started the last week of January 2026.
+- **Weekly banner:** goes with the Social Media Team's weekly insert. No date given.
+- **Digital signage:** the original deliverable was 3 signage graphics per event.
+  Schedules expanded to signage later. No exact date.
+- **Producers:** not answered. Use "all Event Space producers".
+
+### Images referenced in round 2 (not uploaded yet)
+- 55E59353 "PENING", 3945A9D2 "BH", F3223A19 "OPEN", BD7DC2AE "Event Space": early
+  signage and poster work.
+- 91DCF974 "Free Yourself"
+- C013C977 "NewES_20250910_CChessle… Facebook Cover 1200x628"
