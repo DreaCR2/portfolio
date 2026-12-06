@@ -274,8 +274,8 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
 ## Newsletter issues received (ES repo case-study/, Dec 6)
 | File | Issue | Notes |
 |---|---|---|
-| Event Space EBlast - JULY MID MONTH V2 - APPROVED.png | July 16–31, 2026 | First issue sent. Lead feature: Lexar Soccer Fan Zone. |
-| V3 -1300x - Full.png | July 1–16 | Header reads 07/01–07/16. Probably the redesign proposal mockup, not a sent issue. **[ask Drea]** |
+| Event Space EBlast - JULY MID MONTH V2 - APPROVED.png | July 16–31, 2026 | Second issue. Lead feature: Lexar Soccer Fan Zone. |
+| V3 -1300x - Full.png | July 1–16, 2026 | **The first issue** (confirmed by Drea, Dec 6). Lead feature: Photo Tech Camera & Lens Cleaning. |
 | 4422A777… .png / ES August 2of2 Desktop 1300x.pdf | August, 2 of 2 | |
 | SEPTEMBER V3 - Final V3 1.pdf | September, 1 of 2 | |
 | ES SEP2 FULL V3.png | September, 2 of 2 | |
@@ -298,3 +298,7 @@ Title: "The Event Space Newsletter: A System & Strategy Redesign".
    dimensions at 300 dpi.
 3. The 2 print formats (Poster and Letter) are converted to PDF in Photoshop. That's why
    the print PDF metadata names Photoshop.
+
+- Correction: the newsletter launched at the start of July 2026 (July 1–16 issue), not
+  mid-July. Known issues sent: Jul 1, Jul 2, Aug 2, Sep 1, Sep 2, Oct 2, Nov 1, Nov 2,
+  Dec 1. That's 9, against the earlier estimate of 8. **[confirm the count]**
