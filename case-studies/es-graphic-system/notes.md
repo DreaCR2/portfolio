@@ -162,3 +162,50 @@ Author: Andrea Ortado, Associate Art Director, Consumer & Social Marketing.
 - [ ] Confirm the newsletter started July 2026, about 10 issues so far
 - [ ] Number of producers (about 7?)
 - [ ] When did digital signage schedules and the weekly banner start?
+
+## Newsletter redesign case study (Drea's docx, "Event_Space_Newsletter_Case_Study.docx")
+Title: "The Event Space Newsletter: A System & Strategy Redesign".
+
+### Before
+- The newsletter already went out twice a month, but as an automated event feed.
+- The sends pulled events by date window, so the first send carried about 20 events and
+  the second as few as 6.
+- Issues the doc identifies:
+  1. No visual hierarchy: a uniform grid where every event looked the same.
+  2. No brand identity: a sage-green frame and buttons, with only a small logo in the
+     footer.
+  3. Read like a database: repeating Speaker / Event Type / Date / Time rows. A duplicate
+     listing went unnoticed.
+  4. Masthead used a small B&H icon, too small to read and unbalanced against partners.
+  5. Too long, with too much per-event copy and a past-events feed competing at the
+     bottom.
+
+### After
+- Each send covers half the month (1st–15th and 16th–31st), so the load is balanced.
+- One feature event per week, with a full graphic and expanded copy. Smaller cards for
+  the rest of the week, some reduced to a title-only square.
+- The full ES visual system: Bild Yellow, black, script-accent titles, the headshot
+  "with" treatment and the location-marker sign-off.
+- Full B&H wordmark at equal weight to partner logos.
+- Restyled CTAs. A YouTube channel banner replaces the past-events feed. Trimmed copy.
+- A modular build: swappable month headers and a container structure for non-linear
+  elements, coordinated with development for hand-off.
+
+### Scorecard
+- 7 categories, 1–10 each, maximum 70. The production target for a send is 56–63.
+- Total: 27/70 before, 64/70 after (39% to 91%, +37).
+
+| Category | Before | After |
+|---|---|---|
+| Visual Hierarchy & Layout | 3 | 9 |
+| Creative Direction Fit | 3 | 9 |
+| Asset Quality & Execution | 5 | 9 |
+| Typography | 3 | 9 |
+| Brand Consistency | 3 | 10 |
+| CTA Clarity & Placement | 5 | 9 |
+| Mobile Readability | 5 | 9 |
+
+### Questions about the docx
+- [ ] Who scored it: Drea, a team rubric, or a review? Is the 56–63 target an official
+      standard?
+- [ ] Is there a screenshot of the old automated newsletter for a before/after?
